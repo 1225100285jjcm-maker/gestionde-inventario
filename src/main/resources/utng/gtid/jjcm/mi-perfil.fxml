@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="768.0" prefWidth="1366.0" style="-fx-background-color: #f7f7f7; -fx-font-family: 'Segoe UI'; -fx-font-size: 12px;" xmlns="http://javafx.com/javafx/13" xmlns:fx="http://javafx.com/fxml/1" fx:controller="utng.gtid.jjcm.MiPerfilController">
+   <left>
+      <VBox prefWidth="215.0" minWidth="215.0" maxWidth="215.0" spacing="5.0" style="-fx-background-color: white; -fx-border-color: transparent #d7d7d7 transparent transparent; -fx-border-width: 0 1 0 0;">
+         <padding><Insets top="14.0" right="12.0" bottom="14.0" left="12.0" /></padding>
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="10.0"><children><ImageView fitHeight="38.0" fitWidth="38.0" preserveRatio="true" smooth="true"><image><Image url="@images/utng-logo.png" /></image></ImageView><VBox spacing="1.0"><children><Label text="UTNG" style="-fx-font-size: 16px; -fx-font-weight: bold;" /><Label text="Gestión Institucional" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children></VBox></children></HBox>
+            <TextField fx:id="txtBuscarModulo" promptText="⌕  Buscar módulo..." prefHeight="31.0" style="-fx-background-color: white; -fx-border-color: #d4d4d4; -fx-border-radius: 3; -fx-background-radius: 3; -fx-prompt-text-fill: #999999;"><VBox.margin><Insets top="7.0" /></VBox.margin></TextField>
+            <Label text="MENÚ PRINCIPAL" style="-fx-font-size: 9px; -fx-text-fill: #888888;"><VBox.margin><Insets top="5.0" left="4.0" /></VBox.margin></Label>
+            <Button fx:id="btnEstadisticas" userData="estadisticas" onAction="#cambiarVista" text="▥   Estadísticas" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnInventario" userData="inventario" onAction="#cambiarVista" text="◇   Inventario" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnPrestamos" userData="prestamos" onAction="#cambiarVista" text="▣   Préstamos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnOrdenesServicio" userData="ordenes-servicio" onAction="#cambiarVista" text="▧   Órdenes de servicio" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnMantenimientos" userData="mantenimientos" onAction="#cambiarVista" text="⌕   Mantenimientos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnEquipos" userData="equipos" onAction="#cambiarVista" text="▱   Equipos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnUsuarios" userData="usuarios" onAction="#cambiarVista" text="♙   Usuarios" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnReportes" userData="reportes" onAction="#cambiarVista" text="▤   Reportes" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnRespaldos" userData="respaldos" onAction="#cambiarVista" text="▦   Respaldos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Separator><VBox.margin><Insets top="7.0" bottom="7.0" /></VBox.margin></Separator>
+            <Button fx:id="btnPerfil" userData="mi-perfil" onAction="#cambiarVista" text="◎   Mi perfil" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: #e9e9e9; -fx-border-color: #d3d3d3; -fx-background-radius: 3; -fx-border-radius: 3; -fx-alignment: CENTER_LEFT; -fx-font-weight: bold;" />
+            <Button fx:id="btnCerrarSesion" onAction="#cerrarSesion" text="↪   Cerrar sesión" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Region VBox.vgrow="ALWAYS" />
+            <Separator><VBox.margin><Insets bottom="9.0" /></VBox.margin></Separator>
+            <HBox alignment="CENTER_LEFT" spacing="10.0"><children><StackPane prefHeight="34.0" prefWidth="34.0" minHeight="34.0" minWidth="34.0" style="-fx-background-color: #d8d8d8; -fx-background-radius: 20;" /><VBox spacing="1.0"><children><Label fx:id="lblNombreSesion" text="Usuario" style="-fx-font-size: 10px; -fx-font-weight: bold;" /><Label fx:id="lblRolSesion" text="Rol" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children></VBox><Region HBox.hgrow="ALWAYS" /><Label text="●" style="-fx-text-fill: #999999; -fx-font-size: 8px;" /></children></HBox>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <BorderPane>
+         <top>
+            <HBox alignment="CENTER_LEFT" prefHeight="74.0" spacing="12.0" style="-fx-background-color: white; -fx-border-color: transparent transparent #dddddd transparent; -fx-border-width: 0 0 1 0;">
+               <padding><Insets top="9.0" right="18.0" bottom="9.0" left="18.0" /></padding>
+               <children><Button fx:id="btnMenu" text="☰" style="-fx-background-color: transparent; -fx-font-size: 19px; -fx-text-fill: #666666;" /><VBox spacing="3.0"><children><Label text="Inicio   ›   Mi perfil" style="-fx-font-size: 9px; -fx-text-fill: #888888;" /><Label text="Mi perfil" style="-fx-font-size: 17px; -fx-font-weight: bold;" /></children></VBox><Region HBox.hgrow="ALWAYS" /></children>
+            </HBox>
+         </top>
+         <center>
+            <HBox spacing="14.0" style="-fx-background-color: #f7f7f7;">
+               <padding><Insets top="16.0" right="18.0" bottom="18.0" left="18.0" /></padding>
+               <children>
+                  <VBox prefWidth="300.0" spacing="12.0">
+                     <children>
+                        <VBox alignment="CENTER" spacing="9.0" style="-fx-background-color: white; -fx-border-color: #d3d3d3; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 22;">
+                           <children>
+                              <StackPane prefWidth="96.0" prefHeight="96.0" minWidth="96.0" minHeight="96.0" maxWidth="96.0" maxHeight="96.0" style="-fx-background-color: #d8d8d8; -fx-background-radius: 55;"><children><Label text="AH" style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #666666;" /></children></StackPane>
+                              <Label fx:id="lblNombrePerfil" text="Usuario" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+                              <Label fx:id="lblRolPerfil" text="Rol" style="-fx-font-size: 10px; -fx-text-fill: #666666;" />
+                              <Label fx:id="lblCorreoPerfil" text="correo@utng.edu.mx" style="-fx-font-size: 9px; -fx-text-fill: #666666;" />
+                           </children>
+                        </VBox>
+                        <VBox spacing="10.0" style="-fx-background-color: white; -fx-border-color: #d3d3d3; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 14;">
+                           <children><Label text="Resumen de actividad" style="-fx-font-size: 11px; -fx-font-weight: bold;" /><Separator /><HBox><children><Label text="Órdenes gestionadas" /><Region HBox.hgrow="ALWAYS" /><Label text="128" style="-fx-font-weight: bold;" /></children></HBox><HBox><children><Label text="Reportes generados" /><Region HBox.hgrow="ALWAYS" /><Label text="48" style="-fx-font-weight: bold;" /></children></HBox><HBox><children><Label text="Último acceso" /><Region HBox.hgrow="ALWAYS" /><Label text="Hoy, 09:42" style="-fx-font-weight: bold;" /></children></HBox><HBox><children><Label text="Miembro desde" /><Region HBox.hgrow="ALWAYS" /><Label text="Enero 2025" style="-fx-font-weight: bold;" /></children></HBox></children>
+                        </VBox>
+                     </children>
+                  </VBox>
+                  <VBox spacing="12.0" HBox.hgrow="ALWAYS">
+                     <children>
+                        <VBox spacing="11.0" style="-fx-background-color: white; -fx-border-color: #d3d3d3; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 16;">
+                           <children>
+                              <HBox alignment="CENTER_LEFT"><children><VBox><children><Label text="Información personal" style="-fx-font-size: 13px; -fx-font-weight: bold;" /><Label text="Actualiza tus datos de contacto y perfil institucional." style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children></VBox><Region HBox.hgrow="ALWAYS" /><Button fx:id="btnEditarPerfil" text="Editar" style="-fx-background-color: white; -fx-border-color: #cfcfcf; -fx-border-radius: 3; -fx-background-radius: 3;" /></children></HBox>
+                              <Separator />
+                              <HBox spacing="12.0"><children><VBox spacing="4.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"><children><Label text="Nombre" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><TextField fx:id="txtNombre" text="Alejandro" prefHeight="35.0" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /></children></VBox><VBox spacing="4.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"><children><Label text="Apellidos" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><TextField fx:id="txtApellidos" text="Herrera Martínez" prefHeight="35.0" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /></children></VBox></children></HBox>
+                              <HBox spacing="12.0"><children><VBox spacing="4.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"><children><Label text="Correo institucional" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><TextField fx:id="txtCorreo" text="alejandro.herrera@utng.edu.mx" prefHeight="35.0" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /></children></VBox><VBox spacing="4.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"><children><Label text="Teléfono" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><TextField fx:id="txtTelefono" text="418 000 0000" prefHeight="35.0" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /></children></VBox></children></HBox>
+                              <HBox spacing="12.0"><children><VBox spacing="4.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"><children><Label text="Puesto" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><TextField fx:id="txtPuesto" text="Administrador del sistema" prefHeight="35.0" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /></children></VBox><VBox spacing="4.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"><children><Label text="Departamento" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><TextField fx:id="txtDepartamento" text="Tecnologías de la Información" prefHeight="35.0" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /></children></VBox></children></HBox>
+                              <HBox alignment="CENTER_RIGHT" spacing="8.0"><children><Button fx:id="btnCancelarPerfil" text="Cancelar" style="-fx-background-color: white; -fx-border-color: #cccccc; -fx-border-radius: 3; -fx-background-radius: 3;" /><Button fx:id="btnGuardarPerfil" text="Guardar cambios" style="-fx-background-color: #e5e5e5; -fx-border-color: #c8c8c8; -fx-border-radius: 3; -fx-background-radius: 3; -fx-font-weight: bold;" /></children></HBox>
+                           </children>
+                        </VBox>
+                        <HBox spacing="12.0" VBox.vgrow="ALWAYS">
+                           <children>
+                              <VBox spacing="9.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #d3d3d3; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 15;">
+                                 <children><Label text="Seguridad" style="-fx-font-size: 13px; -fx-font-weight: bold;" /><Label text="Cambia periódicamente tu contraseña." style="-fx-font-size: 9px; -fx-text-fill: #666666;" /><Separator /><Label text="Contraseña actual" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><PasswordField fx:id="txtContrasenaActual" promptText="Contraseña actual" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /><Label text="Nueva contraseña" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><PasswordField fx:id="txtNuevaContrasena" promptText="Nueva contraseña" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /><Label text="Confirmar contraseña" style="-fx-font-size: 9px; -fx-font-weight: bold;" /><PasswordField fx:id="txtConfirmarContrasena" promptText="Confirmar contraseña" style="-fx-background-color: white; -fx-border-color: #d2d2d2; -fx-border-radius: 3; -fx-background-radius: 3;" /><Button fx:id="btnCambiarContrasena" text="Cambiar contraseña" maxWidth="Infinity" style="-fx-background-color: #e7e7e7; -fx-border-color: #c8c8c8; -fx-border-radius: 3; -fx-background-radius: 3; -fx-font-weight: bold;" /></children>
+                              </VBox>
+                              <VBox spacing="10.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #d3d3d3; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 15;">
+                                 <children><Label text="Preferencias y sesiones" style="-fx-font-size: 13px; -fx-font-weight: bold;" /><Label text="Configura avisos y accesos de tu cuenta." style="-fx-font-size: 9px; -fx-text-fill: #666666;" /><Separator /><HBox alignment="CENTER_LEFT"><children><VBox><children><Label text="Notificaciones por correo" style="-fx-font-weight: bold;" /><Label text="Recibe avisos importantes del sistema." style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children></VBox><Region HBox.hgrow="ALWAYS" /><Button fx:id="btnAlternarNotificacionesCorreo" text="Activadas" style="-fx-background-color: #dddddd; -fx-border-color: #c8c8c8; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 9px;" /></children></HBox><Separator /><HBox alignment="CENTER_LEFT"><children><VBox><children><Label text="Resumen semanal" style="-fx-font-weight: bold;" /><Label text="Informe de actividad cada lunes." style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children></VBox><Region HBox.hgrow="ALWAYS" /><Button fx:id="btnAlternarResumenSemanal" text="Activado" style="-fx-background-color: #dddddd; -fx-border-color: #c8c8c8; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 9px;" /></children></HBox><Separator /><Label text="Sesión actual" style="-fx-font-weight: bold;" /><Label text="Windows · San José Iturbide · Activa ahora" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /><Region VBox.vgrow="ALWAYS" /></children>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+         </center>
+      </BorderPane>
+   </center>
+</BorderPane>

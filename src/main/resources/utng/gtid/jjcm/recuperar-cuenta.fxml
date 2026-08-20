@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Pantalla separada para solicitar la recuperación de una cuenta UTNG. -->
+<BorderPane prefHeight="720.0" prefWidth="1280.0"
+            styleClass="login-background"
+            xmlns="http://javafx.com/javafx/13"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="utng.gtid.jjcm.RecuperarCuentaController">
+   <center>
+      <!-- El formulario permanece centrado incluso al maximizar la ventana. -->
+      <StackPane>
+         <children>
+            <VBox alignment="CENTER" spacing="12.0" maxWidth="430.0"
+                  styleClass="login-card">
+               <padding>
+                  <Insets top="30.0" right="34.0" bottom="30.0" left="34.0" />
+               </padding>
+               <children>
+                  <Label text="Recuperar cuenta" styleClass="title-login" />
+                  <Label text="Escribe los datos registrados en el sistema."
+                         wrapText="true" textAlignment="CENTER"
+                         maxWidth="Infinity" styleClass="subtitle" />
+                  <Region prefHeight="10.0" />
+
+                  <!-- Correo que se comparará con la tabla usuarios. -->
+                  <Label text="Correo institucional" maxWidth="Infinity"
+                         styleClass="login-label" />
+                  <TextField fx:id="txtCorreoRecuperacion"
+                             promptText="usuario@utng.edu.mx"
+                             prefHeight="38.0" maxWidth="Infinity"
+                             styleClass="login-field" />
+
+                  <!-- Acepta el nombre o el nombre completo registrado. -->
+                  <Label text="Usuario (nombre o nombre completo)"
+                         maxWidth="Infinity" styleClass="login-label" />
+                  <TextField fx:id="txtUsuarioRecuperacion"
+                             promptText="Nombre registrado"
+                             prefHeight="38.0" maxWidth="Infinity"
+                             styleClass="login-field" />
+
+                  <!-- La etiqueta muestra campos vacíos o datos no encontrados. -->
+                  <Label fx:id="lblErrorRecuperacion" text="" wrapText="true"
+                         maxWidth="Infinity" styleClass="login-error" />
+
+                  <!-- Sólo envía después de validar ambos campos. -->
+                  <Button fx:id="btnEnviarRecuperacion" text="Enviar datos"
+                          onAction="#enviarSolicitud" prefHeight="40.0"
+                          maxWidth="Infinity" styleClass="login-button" />
+
+                  <!-- Regreso explícito a la pantalla de inicio de sesión. -->
+                  <Button fx:id="btnVolverLogin" text="Volver a inicio de sesión"
+                          onAction="#volverAlLogin" prefHeight="40.0"
+                          maxWidth="Infinity" styleClass="login-button-exit" />
+               </children>
+            </VBox>
+         </children>
+      </StackPane>
+   </center>
+</BorderPane>

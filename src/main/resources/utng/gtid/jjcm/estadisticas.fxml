@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="768.0" prefWidth="1366.0"
+            style="-fx-background-color: #f7f7f7; -fx-font-family: 'Segoe UI'; -fx-font-size: 12px;"
+            xmlns="http://javafx.com/javafx/13" xmlns:fx="http://javafx.com/fxml/1" fx:controller="utng.gtid.jjcm.EstadisticasController">
+   <left>
+      <VBox prefWidth="215.0" minWidth="215.0" maxWidth="215.0" spacing="5.0"
+            style="-fx-background-color: white; -fx-border-color: transparent #d7d7d7 transparent transparent; -fx-border-width: 0 1 0 0;"
+            BorderPane.alignment="CENTER">
+         <padding><Insets top="14.0" right="12.0" bottom="14.0" left="12.0" /></padding>
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+               <children>
+                  <ImageView fitHeight="38.0" fitWidth="38.0" preserveRatio="true" smooth="true">
+                     <image><Image url="@images/utng-logo.png" /></image>
+                  </ImageView>
+                  <VBox spacing="1.0">
+                     <children>
+                        <Label text="UTNG" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+                        <Label text="Gestión Institucional" style="-fx-font-size: 9px; -fx-text-fill: #666666;" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <TextField promptText="⌕  Buscar módulo..." prefHeight="31.0"
+                       style="-fx-background-color: white; -fx-border-color: #d4d4d4; -fx-border-radius: 3; -fx-background-radius: 3; -fx-prompt-text-fill: #999999;">
+               <VBox.margin><Insets top="7.0" /></VBox.margin>
+            </TextField>
+            <Label text="MENÚ PRINCIPAL" style="-fx-font-size: 9px; -fx-text-fill: #888888;">
+               <VBox.margin><Insets top="5.0" left="4.0" /></VBox.margin>
+            </Label>
+            <Button fx:id="btnEstadisticas" userData="estadisticas" onAction="#cambiarVista" text="▥   Estadísticas" prefHeight="31.0" maxWidth="Infinity"
+                          style="-fx-background-color: #e9e9e9; -fx-border-color: #d3d3d3; -fx-background-radius: 3; -fx-border-radius: 3; -fx-alignment: CENTER_LEFT; -fx-font-weight: bold;">
+               
+            </Button>
+            <Button fx:id="btnInventario" userData="inventario" onAction="#cambiarVista" text="◇   Inventario" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnPrestamos" userData="prestamos" onAction="#cambiarVista" text="▣   Préstamos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnOrdenesServicio" userData="ordenes-servicio" onAction="#cambiarVista" text="▧   Órdenes de servicio" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnMantenimientos" userData="mantenimientos" onAction="#cambiarVista" text="⌕   Mantenimientos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnEquipos" userData="equipos" onAction="#cambiarVista" text="▱   Equipos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnUsuarios" userData="usuarios" onAction="#cambiarVista" text="♙   Usuarios" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnReportes" userData="reportes" onAction="#cambiarVista" text="▤   Reportes" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnRespaldos" userData="respaldos" onAction="#cambiarVista" text="▦   Respaldos" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Separator><VBox.margin><Insets top="7.0" bottom="7.0" /></VBox.margin></Separator>
+            <Button fx:id="btnPerfil" userData="mi-perfil" onAction="#cambiarVista" text="◎   Mi perfil" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Button fx:id="btnCerrarSesion" onAction="#cerrarSesion" text="↪   Cerrar sesión" prefHeight="31.0" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-alignment: CENTER_LEFT;" />
+            <Region VBox.vgrow="ALWAYS" />
+            <Separator><VBox.margin><Insets bottom="9.0" /></VBox.margin></Separator>
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+               <children>
+                  <StackPane prefHeight="34.0" prefWidth="34.0" minHeight="34.0" minWidth="34.0" style="-fx-background-color: #d8d8d8; -fx-background-radius: 20;" />
+                  <VBox spacing="1.0">
+                     <children>
+                        <Label fx:id="lblNombreSesion" text="Usuario" style="-fx-font-size: 10px; -fx-font-weight: bold;" />
+                        <Label fx:id="lblRolSesion" text="Rol" style="-fx-font-size: 9px; -fx-text-fill: #666666;" />
+                     </children>
+                  </VBox>
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Label text="●" style="-fx-text-fill: #999999; -fx-font-size: 8px;" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <BorderPane>
+         <top>
+            <HBox alignment="CENTER_LEFT" prefHeight="74.0" spacing="12.0"
+                  style="-fx-background-color: white; -fx-border-color: transparent transparent #dddddd transparent; -fx-border-width: 0 0 1 0;">
+               <padding><Insets top="9.0" right="18.0" bottom="9.0" left="18.0" /></padding>
+               <children>
+                  <Button fx:id="btnMenu" text="☰" style="-fx-background-color: transparent; -fx-font-size: 19px; -fx-text-fill: #666666;" />
+                  <VBox spacing="3.0">
+                     <children>
+                        <Label text="Inicio   ›   Estadísticas" style="-fx-font-size: 9px; -fx-text-fill: #888888;" />
+                        <Label text="Panel de estadísticas" style="-fx-font-size: 17px; -fx-font-weight: bold;" />
+                     </children>
+                  </VBox>
+                  <Region HBox.hgrow="ALWAYS" />
+               </children>
+            </HBox>
+         </top>
+         <center>
+            <VBox spacing="12.0" style="-fx-background-color: #f7f7f7;">
+               <padding><Insets top="14.0" right="18.0" bottom="16.0" left="18.0" /></padding>
+               <children>
+                  <HBox prefHeight="176.0" alignment="CENTER" styleClass="welcome-card">
+                     <padding><Insets top="10.0" right="10.0" bottom="10.0" left="10.0" /></padding>
+                     <children>
+                        <!-- Mensaje institucional que sustituye la imagen y las notificaciones. -->
+                        <VBox alignment="CENTER" spacing="8.0">
+                           <children>
+                              <Label text="BIENVENIDO EQUIPO DE TI" styleClass="title" />
+                              <Label text="Universidad Tecnológica del Norte de Guanajuato" styleClass="subtitle" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <HBox spacing="12.0" prefHeight="100.0">
+                     <children>
+                        <VBox spacing="3.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #d7d7d7; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 12;">
+                           <children><Label text="TOTAL EQUIPOS" style="-fx-font-size: 9px;" /><Label fx:id="lblTotalEquipos" text="0" style="-fx-font-size: 23px; -fx-font-weight: bold;" /><Label text="Dato actualizado" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children>
+                        </VBox>
+                        <VBox spacing="3.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #d7d7d7; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 12;">
+                           <children><Label text="PRÉSTAMOS ACTIVOS" style="-fx-font-size: 9px;" /><Label fx:id="lblPrestamosActivos" text="0" style="-fx-font-size: 23px; -fx-font-weight: bold;" /><Label text="Dato actualizado" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children>
+                        </VBox>
+                        <VBox spacing="3.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #d7d7d7; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 12;">
+                           <children><Label text="ÓRDENES PENDIENTES" style="-fx-font-size: 9px;" /><Label fx:id="lblOrdenesPendientes" text="0" style="-fx-font-size: 23px; -fx-font-weight: bold;" /><Label text="Dato actualizado" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children>
+                        </VBox>
+                        <VBox spacing="3.0" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #d7d7d7; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 12;">
+                           <children><Label text="USUARIOS ACTIVOS" style="-fx-font-size: 9px;" /><Label fx:id="lblUsuariosActivos" text="0" style="-fx-font-size: 23px; -fx-font-weight: bold;" /><Label text="Dato actualizado" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <VBox spacing="5.0" VBox.vgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #d7d7d7; -fx-border-radius: 5; -fx-background-radius: 5; -fx-padding: 12;">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <VBox><children><Label text="Préstamos y devoluciones" style="-fx-font-size: 11px; -fx-font-weight: bold;" /><Label text="Últimos 7 meses" style="-fx-font-size: 9px; -fx-text-fill: #666666;" /></children></VBox>
+                              <Region HBox.hgrow="ALWAYS" />
+                              <Button fx:id="btnSeleccionarAnio" text="2026  ⌄" style="-fx-background-color: white; -fx-border-color: #d4d4d4; -fx-border-radius: 3; -fx-background-radius: 3;" />
+                           </children>
+                        </HBox>
+                        <BarChart fx:id="graficaPrestamos" animated="false" legendVisible="true"
+                                  categoryGap="18.0" barGap="4.0" minHeight="210.0"
+                                  maxWidth="Infinity" VBox.vgrow="ALWAYS">
+                           <xAxis>
+                              <CategoryAxis label="Mes" />
+                           </xAxis>
+                           <yAxis>
+                              <NumberAxis label="Cantidad" forceZeroInRange="true" minorTickVisible="false" />
+                           </yAxis>
+                        </BarChart>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </center>
+      </BorderPane>
+   </center>
+</BorderPane>

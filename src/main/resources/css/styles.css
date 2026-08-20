@@ -1,0 +1,455 @@
+.root-pane {
+    -fx-background-color: #0055ff;
+}
+
+/* Sidebar o barra lateral*/
+.sidebar {
+    -fx-background-color: #213D9B;
+}
+
+/* Botones del menú */
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #D8E2FF;
+    -fx-font-size: 14px;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 20px;
+    -fx-cursor: hand;
+
+    /* Hace que el botón se expanda */
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* Cuando pasas el mouse por encima de los botones */
+.menu-button:hover {
+    -fx-background-color: #2955D8;
+    -fx-text-fill: white;
+}
+
+/* Botón seleccionado */
+.menu-button-selected {
+    -fx-background-color: #1F74FF;
+    -fx-text-fill: white;
+    -fx-background-radius: 12px;
+}
+
+/* Puntito indicador */
+.menu-indicator {
+    -fx-fill: #34F5C5;
+}
+
+.card-cyan {
+    -fx-background-color: #13A7C8;
+    -fx-background-radius: 20px;
+}
+
+.card-teal {
+    -fx-background-color: #1489B2;
+    -fx-background-radius: 20px;
+}
+
+.card-green {
+    -fx-background-color: #2BCDB7;
+    -fx-background-radius: 20px;
+}
+
+/* Tarjeta de bienvenida */
+.welcome-card {
+    -fx-background-color: linear-gradient(
+        to right,
+        #213D9B,
+        #1D5DAF,
+        #167FBC
+    );
+    -fx-background-radius: 25px;
+}
+
+.menu-login {
+    -fx-background-color: #448cff;
+    -fx-text-fill: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 20px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.login-background {
+    -fx-background-color: #00239C;
+}
+
+.login-card {
+    -fx-background-color: #00AB84;
+    -fx-background-radius: 28px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.20), 12,0,0,3);
+}
+
+/* Títulos */
+.title {
+    -fx-text-fill: white;
+    -fx-text-fill: rgb(255, 255, 255);
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+.title-topbar {
+    -fx-text-fill: rgb(18, 18, 18);
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+.title-login {
+    -fx-text-fill: rgb(243, 234, 234);
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+}
+
+/* Subtítulos */
+.subtitle {
+    -fx-text-fill: #D6E5FF;
+    -fx-font-size: 15px;
+}
+
+/* Botón turquesa */
+.primary-button {
+    -fx-background-color: #00f5b7;
+    -fx-text-fill: #113366;
+    -fx-background-radius: 30px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.login-button {
+    -fx-background-color: #006aff;
+    -fx-text-fill: #fbfcff;
+    -fx-background-radius: 30px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.login-button-continue:hover{
+    -fx-background-color: #4af66171;
+    -fx-text-fill: white;
+}
+
+.login-button-exit {
+    -fx-background-color: #006aff;
+    -fx-text-fill: #fbfcff;
+    -fx-background-radius: 30px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.login-button-exit:hover {
+    -fx-background-color: #D32F2F;
+    -fx-text-fill: white;
+}
+
+.logout-button {
+    /* Mantiene el mismo estilo que .menu-button */
+    -fx-background-color: transparent;
+    -fx-text-fill: #D8E2FF;
+    -fx-font-size: 14px;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 20px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.primary-button:hover {
+    -fx-background-color: #4DFFD1;
+}
+
+.card-blue {
+    -fx-background-color: #2947B8;
+    -fx-background-radius: 20px;
+    -fx-background-color: #2947B8;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.20), 12,0,0,3);
+}
+
+.card-cyan {
+    -fx-background-color: #13A7C8;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.20), 12,0,0,3);
+}
+
+.card-teal {
+    -fx-background-color: #1489B2;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.20), 12,0,0,3);
+}
+
+.card-green {
+    -fx-background-color: #2BCDB7;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,.20), 12,0,0,3);
+}
+
+.card-title {
+    -fx-text-fill: #D6E5FF;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.card-number {
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.card-subtitle {
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+}
+
+/* Botón de cerrar sesión */
+.logout-button {
+    /* Mantiene el mismo estilo que .menu-button */
+    -fx-text-fill: #fd0b0b;
+    -fx-font-size: 14px;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 20px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+}
+
+
+/* Efecto al pasar el mouse */
+.logout-button:hover {
+    -fx-background-color: #D32F2F;
+    -fx-text-fill: white;
+}
+
+/* Efecto al presionar */
+.logout-button:pressed {
+    -fx-background-color: #B71C1C;
+    -fx-text-fill: white;
+}
+
+/* ========================================================================== */
+/* TEMA COMPARTIDO DE LAS PANTALLAS FXML                                      */
+/* Estas clases conservan la paleta definida arriba y evitan repetir colores. */
+/* ========================================================================== */
+
+/* Tipografía común de toda la aplicación. */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 12px;
+}
+
+/* Fondo claro que permite distinguir el menú azul y las tarjetas. */
+.app-root {
+    -fx-background-color: #EEF3FF;
+}
+
+/* Identidad situada junto al logotipo del menú lateral. */
+.brand-title {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.brand-subtitle,
+.session-role {
+    -fx-text-fill: #BFD0FF;
+    -fx-font-size: 9px;
+}
+
+.menu-section-label {
+    -fx-text-fill: #9FB9FF;
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+}
+
+.session-name {
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.session-avatar {
+    -fx-background-color: #34F5C5;
+    -fx-background-radius: 20px;
+}
+
+/* Buscador contenido dentro de la barra azul. */
+.sidebar-search {
+    -fx-background-color: rgba(255,255,255,.13);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #C8D7FF;
+    -fx-border-color: rgba(255,255,255,.24);
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+}
+
+.sidebar .separator .line {
+    -fx-border-color: rgba(255,255,255,.22);
+    -fx-border-width: 1px 0 0 0;
+}
+
+/* Se repiten propiedades base para que el botón seleccionado sea autónomo. */
+.menu-button,
+.menu-button-selected,
+.logout-button {
+    -fx-font-size: 12px;
+    -fx-background-radius: 9px;
+    -fx-padding: 8px 12px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.menu-button-selected {
+    -fx-background-color: #1F74FF;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Encabezado superior y títulos de cada módulo. */
+.topbar {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #D8E3F7 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.breadcrumb {
+    -fx-text-fill: #6F7F9E;
+    -fx-font-size: 9px;
+}
+
+.topbar-title {
+    -fx-text-fill: #213D9B;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.topbar-icon-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #213D9B;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+}
+
+.topbar-icon-button:hover {
+    -fx-background-color: #E8EEFF;
+    -fx-background-radius: 20px;
+}
+
+/* Área de trabajo y superficies que contienen formularios o tablas. */
+.content-area {
+    -fx-background-color: #F2F6FD;
+}
+
+.surface-card,
+.table-card {
+    -fx-background-color: white;
+    -fx-border-color: #D6E0F2;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-effect: dropshadow(gaussian, rgba(33,61,155,.08), 8, 0, 0, 2);
+}
+
+.table-header {
+    -fx-background-color: #E8EEFF;
+    -fx-border-color: transparent transparent #D6E0F2 transparent;
+}
+
+/* Botones secundarios y filtros con la misma familia cromática. */
+.secondary-button,
+.filter-button {
+    -fx-background-color: white;
+    -fx-text-fill: #213D9B;
+    -fx-border-color: #BFCDEC;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover,
+.filter-button:hover {
+    -fx-background-color: #E8EEFF;
+}
+
+.filter-button-selected {
+    -fx-background-color: #1F74FF;
+    -fx-text-fill: white;
+    -fx-border-color: #1F74FF;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+/* Campos utilizados fuera del menú y del formulario de acceso. */
+.content-field {
+    -fx-background-color: white;
+    -fx-text-fill: #20304F;
+    -fx-prompt-text-fill: #8290AA;
+    -fx-border-color: #C9D5EC;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+}
+
+.content-field:focused {
+    -fx-border-color: #1F74FF;
+    -fx-effect: dropshadow(gaussian, rgba(31,116,255,.18), 6, 0, 0, 0);
+}
+
+/* Todas las etiquetas dentro de las tarjetas de indicadores son legibles. */
+.card-blue .label,
+.card-cyan .label,
+.card-teal .label,
+.card-green .label {
+    -fx-text-fill: white;
+}
+
+/* El panel de acceso utiliza los mismos azules y verdes institucionales. */
+.login-field {
+    -fx-background-color: rgba(255,255,255,.96);
+    -fx-text-fill: #20304F;
+    -fx-prompt-text-fill: #76839A;
+    -fx-border-color: transparent;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+}
+
+.login-field:focused {
+    -fx-border-color: #34F5C5;
+    -fx-border-width: 2px;
+}
+
+.login-label {
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.login-help {
+    -fx-text-fill: #D6FFF4;
+    -fx-font-size: 9px;
+}
+
+.login-error {
+    -fx-text-fill: #7A0B0B;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+/* Colores de la gráfica de barras del panel de estadísticas. */
+.chart-plot-background {
+    -fx-background-color: #F8FAFF;
+}
+
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: #DDE5F5;
+}
+
+.axis {
+    -fx-tick-label-fill: #53627D;
+}
+
+.default-color0.chart-legend-item-symbol {
+    -fx-background-color: #1F74FF;
+}
+
+.default-color1.chart-legend-item-symbol {
+    -fx-background-color: #2BCDB7;
+}
